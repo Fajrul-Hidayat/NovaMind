@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NovaMind — Your AI-powered mental wellness companion. Build clarity, calm, and resilience with science-backed mindfulness tools designed for modern life." />
+  <meta name="keywords" content="mental wellness, AI therapy, mindfulness, meditation, mental health app" />
+  <meta name="author" content="NovaMind" />
+  <meta property="og:title" content="NovaMind — Find Your Calm. Reclaim Your Mind." />
+  <meta property="og:description" content="AI-powered mental wellness for modern life. Personalized mindfulness, mood tracking, and guided therapy — all in one app." />
+  <meta property="og:image" content="assets/images/hero.png" />
+  <title>NovaMind — Find Your Calm. Reclaim Your Mind.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%23A8C5A0'/><path d='M8 14c0-4 2.5-6 8-6s8 2 8 6c0 2-1 3.5-2.5 4.5L20 24h-8l-1.5-5.5C9 17.5 8 16 8 14z' fill='white'/></svg>" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#" class="nav__logo" aria-label="NovaMind home">
+        <div class="nav__logo-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="16" fill="url(#nm-grad)"/>
+            <path d="M10 18c1-4 3-7 6-7s5 3 6 7" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <circle cx="16" cy="22" r="2" fill="white"/>
+            <defs>
+              <linearGradient id="nm-grad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#A8C5A0"/>
+                <stop offset="1" stop-color="#D4A0A0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="nav__logo-text">NovaMind</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links" role="list">
+        <li><a href="#overview" class="nav__link">How It Works</a></li>
+        <li><a href="#features" class="nav__link">Features</a></li>
+        <li><a href="#testimonials" class="nav__link">Stories</a></li>
+        <li><a href="#pricing" class="nav__link">Plans</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="#cta" class="btn btn--outline btn--sm">Sign In</a>
+        <a href="#cta" class="btn btn--primary btn--sm">Try Free</a>
+        <button class="nav__hamburger" id="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="blob blob--3"></div>
+        <div class="petal-ring" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <div class="badge">
+            <span class="badge__icon">🧠</span>
+            <span>Backed by neuroscience & clinical psychology</span>
+          </div>
+          <h1 class="hero__headline" id="hero-heading">
+            Find Your Calm.<br />
+            <em class="italic-accent">Reclaim Your Mind.</em>
+          </h1>
+          <p class="hero__subheadline">
+            NovaMind uses AI to understand your unique stress patterns and guides you with personalized mindfulness sessions, mood tracking, and gentle therapy tools — built for real life.
+          </p>
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn--primary btn--lg">Start Your Journey</a>
+            <a href="#overview" class="btn btn--ghost btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              See it in action
+            </a>
+          </div>
+
+          <!-- Proof strip -->
+          <div class="hero__proof">
+            <div class="proof-avatars" aria-hidden="true">
+              <div class="p-avatar p-avatar--1"></div>
+              <div class="p-avatar p-avatar--2"></div>
+              <div class="p-avatar p-avatar--3"></div>
+              <div class="p-avatar p-avatar--4"></div>
+            </div>
+            <p class="proof-text"><strong>38,000+</strong> people sleeping better this week</p>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--right">
+          <div class="hero__mockup-wrap">
+            <!-- Breathing ring animation -->
+            <div class="breath-ring breath-ring--outer" aria-hidden="true"></div>
+            <div class="breath-ring breath-ring--mid" aria-hidden="true"></div>
+            <div class="breath-ring breath-ring--inner" aria-hidden="true"></div>
+
+            <img src="assets/images/hero.png"
+                 alt="NovaMind app showing personalized meditation session with mood tracking dashboard"
+                 class="hero__mockup-img"
+                 width="560" height="440"
+                 loading="eager" />
+
+            <!-- Floating cards -->
+            <div class="float-card float-card--mood" aria-hidden="true">
+              <span class="float-card__emoji">😌</span>
+              <div>
+                <p class="float-card__title">Mood today</p>
+                <p class="float-card__value">Calm &amp; Focused</p>
+              </div>
+            </div>
+            <div class="float-card float-card--streak" aria-hidden="true">
+              <span class="float-card__emoji">🔥</span>
+              <div>
+                <p class="float-card__title">Your streak</p>
+                <p class="float-card__value">14 days</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Partner logos -->
+      <div class="hero__logos container reveal">
+        <p class="logos-label">Featured in</p>
+        <div class="logos-strip">
+          <span class="logo-item">Forbes Health</span>
+          <span class="logo-item">Healthline</span>
+          <span class="logo-item">TechCrunch</span>
+          <span class="logo-item">Mindful Magazine</span>
+          <span class="logo-item">Psychology Today</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="overview section" id="overview" aria-labelledby="overview-heading">
+      <div class="container overview__inner">
+        <div class="overview__content reveal reveal--left">
+          <span class="section-label">The Science Behind It</span>
+          <h2 class="section-title" id="overview-heading">Your mind deserves<br/>personalized care.</h2>
+          <p class="section-body">
+            NovaMind's AI engine analyzes your daily check-ins, sleep patterns, and stress levels to build a mental wellness profile unique to you. No one-size-fits-all scripts — just guidance that actually resonates.
+          </p>
+          <ul class="overview__checklist">
+            <li class="check-item">
+              <span class="check-dot" aria-hidden="true"></span>
+              Personalized daily mindfulness rituals
+            </li>
+            <li class="check-item">
+              <span class="check-dot" aria-hidden="true"></span>
+              Science-backed CBT &amp; breathwork exercises
+            </li>
+            <li class="check-item">
+              <span class="check-dot" aria-hidden="true"></span>
+              Sleep optimization &amp; evening wind-down programs
+            </li>
+            <li class="check-item">
+              <span class="check-dot" aria-hidden="true"></span>
+              Private journaling with AI reflection prompts
+            </li>
+          </ul>
+          <a href="#cta" class="btn btn--primary btn--md">Begin Your Assessment</a>
+        </div>
+
+        <div class="overview__visual reveal reveal--right">
+          <div class="overview__img-frame">
+            <img src="assets/images/overview.png"
+                 alt="Abstract neural wellness visualization showing NovaMind's AI mapping your mental patterns"
+                 class="overview__img"
+                 width="520" height="460"
+                 loading="lazy" />
+            <div class="overview-ring overview-ring--1" aria-hidden="true"></div>
+            <div class="overview-ring overview-ring--2" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">What's Inside</span>
+          <h2 class="section-title centered" id="features-heading">Everything you need<br/>to feel better, every day.</h2>
+          <p class="section-body centered">Science, compassion, and a little AI magic — working together for you.</p>
+        </div>
+
+        <div class="features__grid">
+
+          <article class="feature-card reveal" style="--accent:#A8C5A0;">
+            <div class="feature-card__icon" aria-hidden="true">🧘</div>
+            <h3 class="feature-card__title">Guided Meditation</h3>
+            <p class="feature-card__body">500+ audio sessions — from 2-minute micro-meditations to deep 45-minute immersions. Always the right session for your current mood.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#D4A0A0;">
+            <div class="feature-card__icon" aria-hidden="true">📊</div>
+            <h3 class="feature-card__title">Mood Analytics</h3>
+            <p class="feature-card__body">Track how you feel over time and discover hidden patterns. Our AI spots triggers before you do and suggests proactive interventions.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#B5C4E0;">
+            <div class="feature-card__icon" aria-hidden="true">🌬️</div>
+            <h3 class="feature-card__title">Breathwork Engine</h3>
+            <p class="feature-card__body">Box breathing, 4-7-8, Wim Hof, and custom protocols — guided by an animated visual pacer that syncs to your natural rhythm.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#E8C79A;">
+            <div class="feature-card__icon" aria-hidden="true">🌙</div>
+            <h3 class="feature-card__title">Sleep Stories</h3>
+            <p class="feature-card__body">Drift off with immersive bedtime narrations, nature soundscapes, and sleep-inducing binaural beats. Average user falls asleep 23 minutes faster.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#C5A8C5;">
+            <div class="feature-card__icon" aria-hidden="true">✍️</div>
+            <h3 class="feature-card__title">AI Journaling</h3>
+            <p class="feature-card__body">Reflect with gentle AI prompts that go deeper than a blank page. Your journal stays private, encrypted, and only ever yours.</p>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#A0C5B5;">
+            <div class="feature-card__icon" aria-hidden="true">🤝</div>
+            <h3 class="feature-card__title">Therapist Connect</h3>
+            <p class="feature-card__body">Book live video sessions with licensed therapists in-app. NovaMind shares your progress report (with your permission) for more effective sessions.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-band section" aria-label="Impact statistics">
+      <div class="container stats-band__inner">
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="38000">0</span>
+          <span class="stat-sfx">+</span>
+          <p class="stat-lbl">Active users</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="87">0</span>
+          <span class="stat-sfx">%</span>
+          <p class="stat-lbl">Report better sleep</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="500">0</span>
+          <span class="stat-sfx">+</span>
+          <p class="stat-lbl">Guided sessions</p>
+        </div>
+        <div class="stat-div" aria-hidden="true"></div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-target="4">0</span>
+          <span class="stat-sfx">.9★</span>
+          <p class="stat-lbl">App Store rating</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Real Stories</span>
+          <h2 class="section-title centered" id="testimonials-heading">People who found<br/>their calm again.</h2>
+        </div>
+
+        <div class="testimonials__slider" id="testimonials-slider" role="region" aria-label="Customer stories">
+          <div class="testimonials__track" id="testimonials-track">
+
+            <article class="testimonial-card">
+              <p class="t-quote">"After three months of daily check-ins, I genuinely feel like a different person. My anxiety is manageable for the first time in years. NovaMind changed everything for me."</p>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--1" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Anya Patel</p>
+                  <p class="t-role">Nurse, London</p>
+                </div>
+                <div class="t-stars" aria-label="5 stars">★★★★★</div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <p class="t-quote">"I was skeptical about an AI wellness app. But the personalized approach is genuinely different. It noticed my Monday stress pattern before I did and helped me develop a Sunday prep ritual."</p>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--2" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">David Chen</p>
+                  <p class="t-role">Software Engineer, Singapore</p>
+                </div>
+                <div class="t-stars" aria-label="5 stars">★★★★★</div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <p class="t-quote">"The sleep stories knocked me out in under 10 minutes. I used to stare at the ceiling for hours. And the journal prompts? They go so much deeper than I expected."</p>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--3" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Sofia Rossi</p>
+                  <p class="t-role">Teacher, Milan</p>
+                </div>
+                <div class="t-stars" aria-label="5 stars">★★★★★</div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <p class="t-quote">"Being a founder is brutal. NovaMind gave me the 10-minute morning reset I didn't know I needed. My team noticed the difference before I did."</p>
+              <footer class="t-author">
+                <div class="t-avatar t-avatar--4" aria-hidden="true"></div>
+                <div>
+                  <p class="t-name">Marcus Osei</p>
+                  <p class="t-role">Startup Founder, Accra</p>
+                </div>
+                <div class="t-stars" aria-label="5 stars">★★★★★</div>
+              </footer>
+            </article>
+
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="slider-btn" id="slider-prev" aria-label="Previous story">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-dots" id="slider-dots" role="tablist"></div>
+            <button class="slider-btn" id="slider-next" aria-label="Next story">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Simple Plans</span>
+          <h2 class="section-title centered" id="pricing-heading">Invest in your<br/>mental wellness.</h2>
+          <div class="pricing-toggle" role="group" aria-label="Billing toggle">
+            <button class="toggle-btn toggle-btn--active" id="billing-monthly" aria-pressed="true">Monthly</button>
+            <button class="toggle-btn" id="billing-annual" aria-pressed="false">Yearly <span class="save-badge">Save 30%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing__grid">
+
+          <article class="pricing-card reveal">
+            <p class="pricing-card__tier">Free</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="0" data-annual="0">$0</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="pricing-card__desc">Start your wellness journey. No commitments.</p>
+            <ul class="pricing-card__features">
+              <li>5 meditations / week</li>
+              <li>Daily mood journal</li>
+              <li>Basic mood tracker</li>
+              <li>3 sleep stories</li>
+            </ul>
+            <a href="#cta" class="btn btn--outline btn--full">Get Started Free</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <div class="pricing-card__badge">Most Popular ✨</div>
+            <p class="pricing-card__tier">Grow</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="12" data-annual="8">$12</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="pricing-card__desc">For those serious about transforming their mental health.</p>
+            <ul class="pricing-card__features">
+              <li>Unlimited meditations</li>
+              <li>AI mood analytics</li>
+              <li>All breathwork programs</li>
+              <li>Unlimited sleep stories</li>
+              <li>AI journal prompts</li>
+              <li>Progress reports</li>
+            </ul>
+            <a href="#cta" class="btn btn--primary btn--full">Start 14-Day Trial</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <p class="pricing-card__tier">Thrive</p>
+            <div class="pricing-card__price">
+              <span class="price-amount" data-monthly="39" data-annual="27">$39</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="pricing-card__desc">Everything in Grow, plus real human support.</p>
+            <ul class="pricing-card__features">
+              <li>All Grow features</li>
+              <li>2 therapist sessions/mo</li>
+              <li>Priority booking</li>
+              <li>Custom programs</li>
+              <li>Family sharing (2 users)</li>
+            </ul>
+            <a href="#cta" class="btn btn--outline btn--full">Try Thrive</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section" id="cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-card__deco" aria-hidden="true">
+            <div class="cta-blob cta-blob--1"></div>
+            <div class="cta-blob cta-blob--2"></div>
+          </div>
+          <div class="cta-card__content">
+            <span class="big-emoji" aria-hidden="true">🌿</span>
+            <span class="section-label">Take the First Step</span>
+            <h2 class="cta-card__headline" id="cta-heading">Your peace of mind<br/>is one tap away.</h2>
+            <p class="cta-card__body">Join 38,000+ people who chose themselves. Start free — no credit card, no commitment, just calm.</p>
+            <form class="cta-form" id="cta-form" novalidate>
+              <div class="cta-form__group">
+                <label for="cta-email" class="visually-hidden">Email address</label>
+                <input type="email" id="cta-email" name="email" class="cta-form__input" placeholder="Enter your email" autocomplete="email" required aria-required="true" aria-describedby="cta-form-msg" />
+                <button type="submit" class="btn btn--primary" id="cta-submit-btn">Start for Free 🌱</button>
+              </div>
+              <p id="cta-form-msg" class="cta-form__msg" role="alert" aria-live="polite"></p>
+            </form>
+            <p class="cta-footnote">Free forever plan available · Cancel anytime · HIPAA-compliant</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container site-footer__inner">
+      <div class="footer-brand">
+        <a href="#" class="nav__logo" aria-label="NovaMind home">
+          <div class="nav__logo-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="16" fill="url(#nm-foot-grad)"/>
+              <path d="M10 18c1-4 3-7 6-7s5 3 6 7" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <circle cx="16" cy="22" r="2" fill="white"/>
+              <defs>
+                <linearGradient id="nm-foot-grad" x1="0" y1="0" x2="32" y2="32">
+                  <stop stop-color="#A8C5A0"/>
+                  <stop offset="1" stop-color="#D4A0A0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="nav__logo-text">NovaMind</span>
+        </a>
+        <p class="footer-brand__tagline">Nurturing minds, gently.</p>
+        <div class="footer-social" aria-label="Social links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path fill="white" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="white" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">App</h3>
+          <ul>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#pricing" class="footer-link">Plans</a></li>
+            <li><a href="#" class="footer-link">Download</a></li>
+            <li><a href="#" class="footer-link">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Learn</h3>
+          <ul>
+            <li><a href="#" class="footer-link">Blog</a></li>
+            <li><a href="#" class="footer-link">Research</a></li>
+            <li><a href="#" class="footer-link">Therapist Hub</a></li>
+            <li><a href="#" class="footer-link">For Teams</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Company</h3>
+          <ul>
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav__col">
+          <h3 class="footer-nav__heading">Legal</h3>
+          <ul>
+            <li><a href="#" class="footer-link">Privacy</a></li>
+            <li><a href="#" class="footer-link">Terms</a></li>
+            <li><a href="#" class="footer-link">HIPAA</a></li>
+            <li><a href="#" class="footer-link">Cookies</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p class="footer-copyright">© 2026 NovaMind Inc. All rights reserved.</p>
+        <p class="footer-tagline">Made with 💚 for a calmer world.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
